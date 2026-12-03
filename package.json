@@ -64,7 +64,7 @@
         "@vitest/eslint-plugin": "^1.6.28",
         "cspell": "^10.6.0",
         "eslint": "^10.16.0",
-        "eslint-config-prettier": "^10.1.8",
+        "eslint-config-prettier": "^10.1.9",
         "eslint-plugin-playwright": "^2.12.2",
         "globals": "^17.14.0",
         "jiti": "^2.7.0",
