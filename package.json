@@ -68,7 +68,7 @@
         "eslint-plugin-playwright": "^2.12.2",
         "globals": "^17.15.0",
         "jiti": "^2.7.0",
-        "playwright": "^1.65.2",
+        "playwright": "^1.66.0",
         "prettier": "^3.10.2",
         "sass-embedded": "^1.108.2",
         "typescript": "^6.0.3",
