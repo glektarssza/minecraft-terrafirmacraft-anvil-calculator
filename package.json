@@ -65,7 +65,7 @@
         "cspell": "^10.7.0",
         "eslint": "^10.17.0",
         "eslint-config-prettier": "^10.2.0",
-        "eslint-plugin-playwright": "^2.12.2",
+        "eslint-plugin-playwright": "^2.12.3",
         "globals": "^17.15.0",
         "jiti": "^2.7.0",
         "playwright": "^1.66.0",
